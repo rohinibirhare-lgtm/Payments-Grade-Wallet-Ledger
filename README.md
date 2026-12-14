@@ -7,7 +7,7 @@ Learning project for double-entry accounting, safe concurrent transfers, idempot
 Requires Docker Compose. Run:
 
 ```bash
-docker compose up --build
+docker compose up --build          
 ```
 
 API: `http://localhost:8080`. PostgreSQL is available on port 5432. Credentials are for local development only.
